@@ -1,10 +1,8 @@
-### *© 2015 - 2021, DEVLYN DAFYDD CHARLES HURLEY*;	
+### 		*© 2015 - 2021, DEVLYN DAFYDD CHARLES HURLEY*;	
 	_D.B.A._
-### '_Seventy Two Group, U.G._' ("_72.DEVO_"),
-
+### 		'_Seventy Two Group, U.G._' ("_72.DEVO_"),
 
 ***
-
 
 ##### '_Seventy Two Group UE' and its subsidiary_ '_svTECH_', which formally operates as the brand and trade name under which all components of the _'sevNET'_ operating stack ("_sevnet A.C.S._"), including the _sevNET_ components comprising the _sevNET A.C.S._ operating stack (formally known as "_svNT:1_"), those which operate as an optional addition to the core operating stack ("_optional components_"), and those which are functionally independent from the core stack ("_stand-alone components_") are published, distributed, and credited under;`
 ***
